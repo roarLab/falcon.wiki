@@ -1,5 +1,5 @@
 # Falcon Mini Control Board (Latest revision: Rev 0.1)
-![Falcon Mini Rev 0.1](../blob/main/.res/falcon_rev_0.1.png)
+![Falcon Mini Rev 0.1](https://github.com/roarLab/falcon/blob/main/.res/falcon_rev_0.1.png)
 
 PCB Top view: The PCB color may change
 
