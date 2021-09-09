@@ -18,4 +18,7 @@ PCB Top view: The PCB color may change
 | J5   | LED-1     | Front LED flash light    |
 | J10  | TRANS     | Analog video transmitter |
 
+## Board dimensions 
+![Falcon Mini Rev 0.1](https://github.com/roarLab/falcon/blob/main/.res/dimensions.PNG)
+
 
