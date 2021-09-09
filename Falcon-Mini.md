@@ -1,6 +1,8 @@
 # Falcon Mini Control Board (Latest revision: Rev 0.1)
 ![Falcon Mini Rev 0.1](https://github.com/roarLab/falcon/blob/main/.res/falcon_rev_0.1.png)
-The PCB color may change
+PCB Top view: The PCB color may change
+![Falcon Mini Rev 0.1](https://github.com/roarLab/falcon/blob/main/.res/falcon_bot_rev0.1.png)
+PCB Bottom view: The PCB color may change
 
 | Port | Name      | Remarks                  |
 |------|-----------|--------------------------|
